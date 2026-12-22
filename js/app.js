@@ -7,12 +7,13 @@ const tela = document.getElementById('tela');
 const topo = document.getElementById('topo');
 const aviso = document.getElementById('aviso');
 
+// O jogo nasceu com o nome "sintonia": a segunda chave recupera o que foi salvo naquela época.
 const ler = (nome, padrao) => {
-  try { return JSON.parse(localStorage.getItem(`sintonia:${nome}`)) ?? padrao; } catch { return padrao; }
+  try { return JSON.parse(localStorage.getItem(`meio-termo:${nome}`) ?? localStorage.getItem(`sintonia:${nome}`)) ?? padrao; } catch { return padrao; }
 };
 // Em aba anônima ou sem espaço o jogo segue, só não lembra depois de recarregar.
 const gravar = (nome, valor) => {
-  try { localStorage.setItem(`sintonia:${nome}`, JSON.stringify(valor)); } catch { /* sem armazenamento */ }
+  try { localStorage.setItem(`meio-termo:${nome}`, JSON.stringify(valor)); } catch { /* sem armazenamento */ }
 };
 
 const CATS_PADRAO = CATEGORIAS.filter((c) => c.id !== 'climao').map((c) => c.id);
@@ -68,7 +69,7 @@ function inicio() {
   const emCurso = jogo && jogo.fase !== 'fim';
   mostrar(`
     <div class="abertura">
-      <h1 class="marca">Sintonia</h1>
+      <h1 class="marca">Meio-termo</h1>
       ${mostrador({ alvo: 68, palpite: 61, tema: {} })}
     </div>
     <p>Uma pessoa vê onde está o alvo e dá uma dica. O grupo conversa e gira o ponteiro. Basta um celular, passado de mão em mão.</p>

@@ -1,1 +1,1 @@
-{ "name": "sintonia", "private": true, "type": "module", "scripts": { "test": "node --test tests/*.test.mjs", "start": "python3 -m http.server 8123" } }
+{ "name": "meio-termo", "private": true, "type": "module", "scripts": { "test": "node --test tests/*.test.mjs", "start": "python3 -m http.server 8123" } }

@@ -1,10 +1,10 @@
-# Sintonia
+# Meio-termo
 
 Jogo de adivinhar em grupo, com um celular só, inspirado em Wavelength. Uma
 pessoa vê o alvo entre duas pontas (“Frio” e “Quente”) e dá uma dica. O grupo
 gira o ponteiro.
 
-Jogue em https://cehaga.github.io/sintonia/
+Jogue em https://cehaga.github.io/meio-termo/
 
 - Dois times, com aposta de lado do rival, ou todos juntos com 7 cartas.
 - 18 categorias, 331 pares prontos e 8.759 temas contando os cruzamentos de

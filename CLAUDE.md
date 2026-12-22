@@ -1,4 +1,4 @@
-# Sintonia
+# Meio-termo
 
 Jogo de festa para um celular só, em português, feito para o GitHub Pages.
 Etapas em `PLANO.md`, direção visual em `DESIGN.md`.

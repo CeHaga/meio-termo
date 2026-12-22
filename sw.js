@@ -1,5 +1,5 @@
 // Rede primeiro, cache como reserva: atualizações chegam na hora e o jogo abre sem internet.
-const CACHE = 'sintonia-v1';
+const CACHE = 'meio-termo-v1';
 const ARQUIVOS = [
   './', 'index.html', 'css/estilo.css', 'js/app.js', 'js/temas.js', 'js/sorteio.js', 'js/jogo.js',
   'js/mostrador.js', 'manifest.webmanifest', 'icone.svg', 'icone-180.png', 'icone-192.png', 'icone-512.png',
@@ -12,7 +12,7 @@ self.addEventListener('install', (ev) => {
 self.addEventListener('activate', (ev) => {
   // O domínio é compartilhado com outros projetos do GitHub Pages: só mexe nos caches daqui.
   ev.waitUntil(caches.keys()
-    .then((ks) => Promise.all(ks.filter((k) => k.startsWith('sintonia-') && k !== CACHE).map((k) => caches.delete(k))))
+    .then((ks) => Promise.all(ks.filter((k) => /^(meio-termo|sintonia)-/.test(k) && k !== CACHE).map((k) => caches.delete(k))))
     .then(() => self.clients.claim()));
 });
 self.addEventListener('fetch', (ev) => {

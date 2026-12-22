@@ -1,5 +1,5 @@
 {
-  "name": "Sintonia", "short_name": "Sintonia", "lang": "pt-BR",
+  "name": "Meio-termo", "short_name": "Meio-termo", "lang": "pt-BR",
   "description": "Jogo de adivinhar em grupo com um celular só",
   "start_url": "./", "scope": "./", "display": "standalone",
   "background_color": "#0f3d3e", "theme_color": "#0f3d3e",
